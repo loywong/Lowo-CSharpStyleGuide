@@ -50,7 +50,7 @@ namespace UnityCSharpStyleGuide.Examples
             }
 
             // 停止自己启动的协程
-            if (_waitRoutine != null)
+            if (_waitRoutine)
             {
                 StopCoroutine(_waitRoutine);
                 _waitRoutine = null;
@@ -67,7 +67,7 @@ namespace UnityCSharpStyleGuide.Examples
         private void BeginWait()
         {
             // 无需并行的协程：先 Stop 再 Start，避免重复叠加
-            if (_waitRoutine != null)
+            if (_waitRoutine)
             {
                 StopCoroutine(_waitRoutine);
             }
@@ -79,7 +79,7 @@ namespace UnityCSharpStyleGuide.Examples
         private void CancelWait()
         {
             // 只停止自己的协程，不要使用 StopAllCoroutines() 误杀其他流程
-            if (_waitRoutine != null)
+            if (_waitRoutine)
             {
                 StopCoroutine(_waitRoutine);
                 _waitRoutine = null;
@@ -119,7 +119,7 @@ namespace UnityCSharpStyleGuide.Examples
 
             public void Stop()
             {
-                if (_routine == null || !_runner) return;
+                if (!_routine || !_runner) return;
 
                 _runner.StopCoroutine(_routine);
                 _routine = null;
