@@ -20,7 +20,7 @@ if (healthBar is null) { }
 if (healthBar is not null) { }
 
 // 错误：?. 绕过 Unity 生命周期检查，已销毁对象上可能继续访问
-healthBar.gameObject.SetActive(false);
+healthBar?.gameObject.SetActive(false);
 ```
 
 ### 1.1 对象本身与 gameObject
