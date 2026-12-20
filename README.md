@@ -1,5 +1,7 @@
 # Unity C# 通用代码规范
 
+> **English summary:** A practical, Unity-specific C# coding and code-review guide covering naming, Unity null semantics, lifecycle and async rules, Unity API/performance boundaries, ScriptableObject usage, and a reusable review checklist. It is framework-agnostic and intended to be forked and adapted by teams.
+
 面向所有 Unity C# 项目的通用编码与审查规范，聚焦基础、可迁移的 C# 语言约定与 Unity 引擎实践，不绑定具体项目架构、框架封装或业务逻辑。
 
 ## 适用范围
@@ -41,3 +43,11 @@
 - 正确性优先于简洁，简洁优先于聪明。
 - 只改动任务需要的内容，不顺手重构无关代码。
 - 规范用于减少缺陷与沟通成本，不做没有依据的教条约束。
+
+## 来源与使用
+
+本文整理自生产 Unity 客户端项目的日常编码与 Code Review 实践，已去除具体项目框架、业务规则与内部信息。团队可将其作为新代码与 PR 审查的基线，再叠加项目自身约定；也欢迎按各自项目调整。
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
